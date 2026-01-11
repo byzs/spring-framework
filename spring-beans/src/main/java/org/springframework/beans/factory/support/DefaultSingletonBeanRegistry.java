@@ -60,7 +60,7 @@ import org.springframework.util.StringUtils;
  * {@link AbstractBeanFactory} and {@link DefaultListableBeanFactory}
  * (which inherit from it). Can alternatively also be used as a nested
  * helper to delegate to.
- *
+ * Spring默认使用的单例Bean的注册中心
  * @author Juergen Hoeller
  * @since 2.0
  * @see #registerSingleton

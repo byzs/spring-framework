@@ -76,6 +76,7 @@ public interface SmartInstantiationAwareBeanPostProcessor extends InstantiationA
 	 * would expose otherwise. Note that the object returned by this method will
 	 * be used as bean reference unless the post-processor returns a different
 	 * wrapper from said post-process callbacks. In other words: Those post-process
+	 *
 	 * callbacks may either eventually expose the same reference or alternatively
 	 * return the raw bean instance from those subsequent callbacks (if the wrapper
 	 * for the affected bean has been built for a call to this method already,

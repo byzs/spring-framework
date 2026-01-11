@@ -43,6 +43,7 @@ package org.springframework.core;
  * @since 2.5
  * @see org.springframework.beans.factory.config.PropertyOverrideConfigurer
  * @see org.springframework.beans.factory.config.PropertyPlaceholderConfigurer
+ * 后置处理器的执行顺序
  */
 public interface PriorityOrdered extends Ordered {
 }

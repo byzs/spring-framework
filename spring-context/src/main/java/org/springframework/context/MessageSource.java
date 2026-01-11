@@ -23,7 +23,7 @@ import org.springframework.lang.Nullable;
 /**
  * Strategy interface for resolving messages, with support for the parameterization
  * and internationalization of such messages.
- *
+ * 国际化解析器
  * <p>Spring provides two out-of-the-box implementations for production:
  * <ul>
  * <li>{@link org.springframework.context.support.ResourceBundleMessageSource}: built

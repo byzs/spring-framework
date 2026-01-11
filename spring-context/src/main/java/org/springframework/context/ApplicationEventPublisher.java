@@ -20,7 +20,7 @@ package org.springframework.context;
  * Interface that encapsulates event publication functionality.
  *
  * <p>Serves as a super-interface for {@link ApplicationContext}.
- *
+ *  事件派发器
  * @author Juergen Hoeller
  * @author Stephane Nicoll
  * @since 1.1.1

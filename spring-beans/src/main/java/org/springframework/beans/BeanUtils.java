@@ -209,7 +209,7 @@ public abstract class BeanUtils {
 						argsWithDefaultValues[i] = args[i];
 					}
 				}
-				return ctor.newInstance(argsWithDefaultValues);
+				return ctor.newInstance(argsWithDefaultValues); // 创建bean对象实例
 			}
 		}
 		catch (InstantiationException ex) {
