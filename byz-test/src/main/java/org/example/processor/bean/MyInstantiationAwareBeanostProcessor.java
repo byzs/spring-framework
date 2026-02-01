@@ -14,7 +14,7 @@ import org.springframework.stereotype.Component;
 public class MyInstantiationAwareBeanostProcessor implements InstantiationAwareBeanPostProcessor {
 
 	public MyInstantiationAwareBeanostProcessor() {
-		System.out.println("InstantiationAwareBeanPostProcessor");
+		System.out.println("MyInstantiationAwareBeanostProcessor");
 	}
 
 	@Override

@@ -131,16 +131,31 @@ class ConditionEvaluator {
 	 */
 	private static class ConditionContextImpl implements ConditionContext {
 
+		/**
+		 * BeanDefinition 注册信息
+		 */
 		@Nullable
 		private final BeanDefinitionRegistry registry;
 
+		/**
+		 * Bean工厂
+		 */
 		@Nullable
 		private final ConfigurableListableBeanFactory beanFactory;
 
+		/**
+		 * 环境
+		 */
 		private final Environment environment;
 
+		/**
+		 * 资源加载器
+		 */
 		private final ResourceLoader resourceLoader;
 
+		/**
+		 * 类加载器
+		 */
 		@Nullable
 		private final ClassLoader classLoader;
 

@@ -59,6 +59,8 @@ import org.springframework.util.StringValueResolver;
  * @see org.springframework.context.MessageSourceAware
  * @see org.springframework.context.ApplicationContextAware
  * @see org.springframework.context.support.AbstractApplicationContext#refresh()
+ *
+ * 判断是否实现了Aware接口的后置处理器
  */
 class ApplicationContextAwareProcessor implements BeanPostProcessor {
 

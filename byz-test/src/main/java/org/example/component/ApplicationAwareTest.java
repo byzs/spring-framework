@@ -26,7 +26,7 @@ public class ApplicationAwareTest implements ApplicationContextAware {
 	}
 
 	public ApplicationAwareTest(){
-		System.out.printf("无参构造");
+		System.out.printf("-----------------------------ApplicationAwareTest()");
 	}
 
 

@@ -1,8 +1,10 @@
 package org.example.processor.bean;
 
 import org.springframework.beans.BeansException;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.beans.factory.config.BeanPostProcessor;
 import org.springframework.stereotype.Component;
+import org.springframework.util.SystemPropertyUtils;
 
 /**
  * @Description Bean postProcessor
@@ -11,6 +13,10 @@ import org.springframework.stereotype.Component;
  */
 @Component
 public class MyBeanPostProcessor implements BeanPostProcessor {
+
+
+	@Value("22323")
+	private String dd;
 
 	public MyBeanPostProcessor() {
 		System.out.println("BeanPostProcessor");

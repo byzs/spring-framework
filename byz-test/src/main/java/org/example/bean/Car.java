@@ -12,6 +12,14 @@ public class Car {
 
 	private String color;
 
+	public Car() {
+		System.out.printf("-------------------Car");
+	}
+
+	public Car(String brand, String color) {
+		this.brand = brand;
+		this.color = color;
+	}
 
 	public String getBrand() {
 		return brand;
